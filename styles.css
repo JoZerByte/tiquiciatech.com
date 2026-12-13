@@ -237,12 +237,12 @@ a { color: inherit; }
 }
 .flow-link::after {
   content: ""; position: absolute; right: 0; top: 50%; margin-top: 2.5px;
-  border: 7px solid transparent; border-left: 11px solid var(--cobre); border-right: 0;
+  width: 11px; height: 14px; background: var(--cobre); clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
 .flow-both::before { left: 10px; }
 .flow-both span::before {
   content: ""; position: absolute; left: 0; top: 50%; margin-top: 2.5px;
-  border: 7px solid transparent; border-right: 11px solid var(--cobre); border-left: 0;
+  width: 11px; height: 14px; background: var(--cobre); clip-path: polygon(100% 0, 0 50%, 100% 100%);
 }
 
 .caps, .modules {
@@ -319,9 +319,9 @@ form .btn { justify-self: start; }
   .flow-link { height: 70px; place-items: center start; }
   .flow-link span { padding: 0 0 0 calc(50% + 16px); text-align: left; }
   .flow-link::before { left: 50%; right: auto; top: 0; bottom: 10px; width: 3px; height: auto; margin: 0 0 0 -1.5px; }
-  .flow-link::after { right: auto; left: 50%; top: auto; bottom: 0; margin: 0 0 0 -7px; border: 7px solid transparent; border-top: 11px solid var(--cobre); border-bottom: 0; }
+  .flow-link::after { right: auto; left: 50%; top: auto; bottom: 0; margin: 0 0 0 -7px; width: 14px; height: 11px; clip-path: polygon(0 0, 100% 0, 50% 100%); }
   .flow-both::before { top: 10px; }
-  .flow-both span::before { left: 50%; top: 0; margin: 0 0 0 -7px; border: 7px solid transparent; border-bottom: 11px solid var(--cobre); border-top: 0; }
+  .flow-both span::before { left: 50%; top: 0; margin: 0 0 0 -7px; width: 14px; height: 11px; clip-path: polygon(50% 0, 0 100%, 100% 100%); }
   .top nav a:not(.nav-cta):not(.nav-lang) { display: none; }
 }
 
