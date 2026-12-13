@@ -249,6 +249,7 @@ a { color: inherit; }
   border-top: 1.5px solid rgba(238, 243, 241, .25);
 }
 .case-note p { max-width: 68ch; }
+.case-note p + p { margin-top: 12px; }
 
 .next { margin-top: clamp(32px, 4vw, 48px); font-size: 1.15rem; }
 .next a { color: var(--guaria); font-weight: 600; text-underline-offset: 4px; }

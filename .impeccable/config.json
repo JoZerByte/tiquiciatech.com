@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "tiquiciatech-site/styles.css"
+        ],
+        "createdAt": "2026-12-13T19:21:52.238Z",
+        "reason": "Claude: los bordes marcados son triángulos CSS (puntas de flecha del diagrama), no bordes laterales de tarjetas"
+      }
+    ]
+  }
+}

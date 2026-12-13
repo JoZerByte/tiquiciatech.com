@@ -44,7 +44,7 @@ Para cambiar el correo de destino, cámbielo en `index.html` (atributo `action` 
 
 ## Agregar un proyecto nuevo
 
-En `index.html`, sección `id="trabajo"`, copie un bloque `<article class="case">…</article>` (el de Doctor Eléctrico es el más simple) y cambie los textos. Repita el cambio en `en/index.html`.
+En `index.html`, sección `id="trabajo"`, copie un bloque `<article class="case">…</article>` (el de Dr.Eléctrico es el más simple) y cambie los textos. Repita el cambio en `en/index.html`.
 
 ## SEO
 
@@ -61,4 +61,4 @@ Pendiente fuera del código (una sola vez, después de publicar):
 1. Registrar el dominio en [Google Search Console](https://search.google.com/search-console) y enviar `https://tiquiciatech.com/sitemap.xml`.
 2. Hacer lo mismo en [Bing Webmaster Tools](https://www.bing.com/webmasters).
 3. Crear el Perfil de Empresa en Google (Google Business Profile) para búsquedas locales en Costa Rica.
-4. Conseguir enlaces desde los sitios de Geeky Feeder y Doctor Eléctrico hacia tiquiciatech.com.
+4. Conseguir enlaces desde los sitios de GeekyFeeder y Dr.Eléctrico hacia tiquiciatech.com.
