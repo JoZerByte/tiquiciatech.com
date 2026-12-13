@@ -3,15 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tiquicia Tech — Software conectado con hardware, especializado y a la medida</title>
-  <meta name="description" content="Tiquicia Tech S.A. desarrolla software conectado con hardware, software especializado y software a la medida desde Costa Rica. Creadores del software de Geeky Feeder y Doctor Eléctrico.">
+  <title>Tiquicia Tech | Desarrollo de software a la medida en Costa Rica</title>
+  <meta name="description" content="Empresa costarricense de desarrollo de software: software conectado con hardware (IoT), software especializado y a la medida para empresas de Costa Rica y el mundo.">
   <link rel="canonical" href="https://tiquiciatech.com/">
-  <meta property="og:title" content="Tiquicia Tech — Software que hace funcionar al hardware">
-  <meta property="og:description" content="Software conectado con hardware, software especializado y software a la medida. Hecho en Costa Rica.">
+  <link rel="alternate" hreflang="es" href="https://tiquiciatech.com/">
+  <link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Tiquicia Tech">
+  <meta property="og:title" content="Tiquicia Tech | Software que hace funcionar al hardware">
+  <meta property="og:description" content="Desarrollo de software conectado con hardware, software especializado y software a la medida. Hecho en Costa Rica.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tiquiciatech.com/">
+  <meta property="og:locale" content="es_CR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://tiquiciatech.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tiquicia Tech: software que hace funcionar al hardware">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0f3b33">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://tiquiciatech.com/#org",
+   "name": "Tiquicia Tech",
+   "legalName": "Tiquicia Tech S.A.",
+   "url": "https://tiquiciatech.com/",
+   "logo": "https://tiquiciatech.com/logo.png",
+   "image": "https://tiquiciatech.com/og.png",
+   "email": "info@tiquiciatech.com",
+   "description": "Empresa costarricense de desarrollo de software: software conectado con hardware, software especializado y software a la medida.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CR"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Costa Rica"
+    },
+    {
+     "@type": "Place",
+     "name": "Worldwide"
+    }
+   ],
+   "knowsLanguage": [
+    "es",
+    "en"
+   ],
+   "knowsAbout": [
+    "Desarrollo de software a la medida",
+    "Software conectado con hardware",
+    "Internet de las cosas (IoT)",
+    "Firmware",
+    "Aplicaciones web",
+    "Aplicaciones móviles",
+    "Custom software development",
+    "Embedded software"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "email": "info@tiquiciatech.com",
+    "availableLanguage": [
+     "Spanish",
+     "English"
+    ]
+   },
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de desarrollo de software",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Software conectado con hardware",
+       "description": "Aplicaciones, servicios y firmware que se comunican con dispositivos físicos."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Software especializado",
+       "description": "Herramientas hechas para un oficio o una industria en particular."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Software a la medida",
+       "description": "Sistemas web y móviles construidos según la forma en que trabaja cada empresa."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://tiquiciatech.com/#web",
+   "url": "https://tiquiciatech.com/",
+   "name": "Tiquicia Tech",
+   "inLanguage": [
+    "es",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://tiquiciatech.com/#org"
+   }
+  }
+ ]
+}
+  </script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -33,13 +144,14 @@
       <nav aria-label="Principal">
         <a href="#servicios">Qué hacemos</a>
         <a href="#trabajo">Nuestro trabajo</a>
+        <a class="nav-lang" href="en/" lang="en" hreflang="en">English</a>
         <a class="nav-cta" href="#contacto">Escríbanos</a>
       </nav>
     </header>
 
     <section class="hero">
       <h1>Software que hace funcionar al hardware.</h1>
-      <p class="lead">Diseñamos y construimos software conectado con hardware, software especializado y software a la medida. Desde Costa Rica, para empresas que necesitan algo que no viene en una caja.</p>
+      <p class="lead">Somos una empresa de desarrollo de software en Costa Rica. Diseñamos y construimos software conectado con hardware, software especializado y software a la medida para empresas que necesitan algo que no viene en una caja.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#contacto">Cuéntenos su proyecto</a>
         <a class="btn btn-ghost" href="#trabajo">Ver nuestro trabajo</a>
@@ -96,7 +208,7 @@
   <main id="contenido">
     <section class="block" id="servicios">
       <div class="wrap">
-        <h2>Qué hacemos</h2>
+        <h2>Desarrollo de software, de principio a fin</h2>
         <p class="intro">Tres tipos de proyecto, un mismo equipo. Nos encargamos del software completo: lo que corre en el dispositivo, lo que corre en la nube y lo que ve la persona que lo usa.</p>
 
         <ul class="services">
@@ -118,8 +230,8 @@
 
     <section class="block work" id="trabajo">
       <div class="wrap">
-        <h2>Nuestro trabajo</h2>
-        <p class="intro">Dos productos que hoy funcionan con software hecho por completo en Tiquicia Tech.</p>
+        <h2>Productos que funcionan con nuestro software</h2>
+        <p class="intro">Geeky Feeder y Doctor Eléctrico son nuestros primeros clientes. Todo su software fue diseñado y desarrollado en Tiquicia Tech.</p>
 
         <div class="projects">
           <article class="project">
@@ -142,7 +254,7 @@
       <div class="wrap contact-grid">
         <div>
           <h2>Escríbanos</h2>
-          <p class="intro">Cuéntenos qué quiere construir o qué problema necesita resolver. Le respondemos por correo.</p>
+          <p class="intro">Cuéntenos qué quiere construir o qué problema necesita resolver. Trabajamos con empresas de Costa Rica y de cualquier parte del mundo, en español o en inglés. Le respondemos por correo.</p>
           <p class="mail">También puede escribir directo a<br><a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a></p>
         </div>
 
@@ -182,7 +294,7 @@
   <footer class="foot">
     <div class="wrap foot-row">
       <p>© <span id="year">2026</span> Tiquicia Tech S.A. Costa Rica.</p>
-      <p><a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a></p>
+      <p><a href="en/" lang="en" hreflang="en">English</a> &nbsp; <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a></p>
     </div>
   </footer>
 

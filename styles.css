@@ -241,7 +241,7 @@ form .btn { justify-self: start; }
 @media (max-width: 760px) {
   .services li, .contact-grid, .projects { grid-template-columns: 1fr; }
   .project { min-height: 0; }
-  .top nav a:not(.nav-cta) { display: none; }
+  .top nav a:not(.nav-cta):not(.nav-lang) { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

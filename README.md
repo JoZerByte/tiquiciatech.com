@@ -9,6 +9,9 @@ Sitio web de Tiquicia Tech S.A. Es un sitio estático (HTML, CSS y JavaScript, s
 | `index.html` | Todo el contenido de la página: textos, servicios, proyectos y formulario |
 | `styles.css` | Colores, tipografías y diseño. Los colores están al inicio, en `:root` |
 | `script.js` | Envío del formulario de contacto |
+| `en/index.html` | Versión en inglés. Cada cambio de texto en `index.html` debe repetirse aquí |
+| `sitemap.xml`, `robots.txt` | Indican a los buscadores qué páginas existen |
+| `og.png`, `logo.png` | Imagen al compartir el enlace y logo para buscadores |
 | `gracias.html` | Página que se muestra tras enviar el formulario sin JavaScript |
 | `CNAME` | Dominio personalizado para GitHub Pages (`tiquiciatech.com`) |
 
@@ -42,3 +45,20 @@ Para cambiar el correo de destino, cámbielo en `index.html` (atributo `action` 
 ## Agregar un proyecto nuevo
 
 En `index.html`, dentro de `<div class="projects">`, copie un bloque `<article class="project">…</article>` y cambie el nombre y la descripción.
+
+## SEO
+
+Cada página tiene título, descripción, URL canónica, etiquetas `hreflang` (español e inglés), Open Graph y datos estructurados de schema.org (bloque `application/ld+json` en el `<head>`).
+
+Al cambiar contenido:
+
+- Si agrega o quita un servicio, actualice también `hasOfferCatalog` en el bloque `ld+json` de ambas versiones.
+- Si agrega una página nueva, agréguela a `sitemap.xml` y actualice la fecha `lastmod`.
+- Mantenga un solo `<h1>` por página y la descripción en unos 155 caracteres.
+
+Pendiente fuera del código (una sola vez, después de publicar):
+
+1. Registrar el dominio en [Google Search Console](https://search.google.com/search-console) y enviar `https://tiquiciatech.com/sitemap.xml`.
+2. Hacer lo mismo en [Bing Webmaster Tools](https://www.bing.com/webmasters).
+3. Crear el Perfil de Empresa en Google (Google Business Profile) para búsquedas locales en Costa Rica.
+4. Conseguir enlaces desde los sitios de Geeky Feeder y Doctor Eléctrico hacia tiquiciatech.com.

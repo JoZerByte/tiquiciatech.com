@@ -13,6 +13,25 @@
   var button = form.querySelector('button[type="submit"]');
   var ENDPOINT = 'https://formsubmit.co/ajax/info@tiquiciatech.com';
 
+  // Textos del formulario según el idioma de la página (<html lang>).
+  var TEXTS = {
+    es: {
+      email: 'Revise el correo electrónico: parece incompleto.',
+      missing: 'Falta completar: ',
+      sending: 'Enviando mensaje…',
+      sent: 'Mensaje enviado. Le responderemos por correo.',
+      failed: 'No se pudo enviar el mensaje. Intente de nuevo o escriba a info@tiquiciatech.com.'
+    },
+    en: {
+      email: 'Check the email address: it looks incomplete.',
+      missing: 'Still needed: ',
+      sending: 'Sending message…',
+      sent: 'Message sent. We will reply by email.',
+      failed: 'The message could not be sent. Try again or email info@tiquiciatech.com.'
+    }
+  };
+  var t = TEXTS[document.documentElement.lang] || TEXTS.es;
+
   function setStatus(text, kind) {
     status.textContent = text;
     status.className = 'status' + (kind ? ' ' + kind : '');
@@ -32,8 +51,8 @@
     if (firstBad) {
       setStatus(
         firstBad.type === 'email' && firstBad.value
-          ? 'Revise el correo electrónico: parece incompleto.'
-          : 'Falta completar: ' + form.querySelector('label[for="' + firstBad.id + '"]').textContent.trim() + '.',
+          ? t.email
+          : t.missing + form.querySelector('label[for="' + firstBad.id + '"]').textContent.trim() + '.',
         'error'
       );
       firstBad.focus();
@@ -49,7 +68,7 @@
     });
 
     button.disabled = true;
-    setStatus('Enviando mensaje…');
+    setStatus(t.sending);
 
     fetch(ENDPOINT, {
       method: 'POST',
@@ -63,10 +82,10 @@
       })
       .then(function () {
         form.reset();
-        setStatus('Mensaje enviado. Le responderemos por correo.', 'ok');
+        setStatus(t.sent, 'ok');
       })
       .catch(function () {
-        setStatus('No se pudo enviar el mensaje. Intente de nuevo o escriba a info@tiquiciatech.com.', 'error');
+        setStatus(t.failed, 'error');
       })
       .then(function () {
         button.disabled = false;

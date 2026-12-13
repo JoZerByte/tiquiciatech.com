@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tiquiciatech.com/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/"/>
+  </url>
+  <url>
+    <loc>https://tiquiciatech.com/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/"/>
+  </url>
+</urlset>
