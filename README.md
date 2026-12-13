@@ -1,0 +1,44 @@
+# tiquiciatech.com
+
+Sitio web de Tiquicia Tech S.A. Es un sitio estático (HTML, CSS y JavaScript, sin paso de compilación) publicado con GitHub Pages.
+
+## Archivos
+
+| Archivo | Qué contiene |
+| --- | --- |
+| `index.html` | Todo el contenido de la página: textos, servicios, proyectos y formulario |
+| `styles.css` | Colores, tipografías y diseño. Los colores están al inicio, en `:root` |
+| `script.js` | Envío del formulario de contacto |
+| `gracias.html` | Página que se muestra tras enviar el formulario sin JavaScript |
+| `CNAME` | Dominio personalizado para GitHub Pages (`tiquiciatech.com`) |
+
+## Ver el sitio en su computadora
+
+```bash
+python3 -m http.server 8000
+```
+
+Luego abra http://localhost:8000.
+
+## Publicar cambios
+
+Lo que está en la rama `main` es lo que está publicado. Para tener control de cada publicación:
+
+1. Cree una rama para el cambio: `git checkout -b mi-cambio`
+2. Edite, revise en su computadora y haga commit.
+3. Suba la rama y abra un pull request: `git push -u origin mi-cambio` y `gh pr create`
+4. Cuando esté conforme, haga merge a `main`. GitHub Pages publica en uno o dos minutos.
+
+Para deshacer una publicación: `git revert <commit>` en `main` y `git push`.
+
+## Formulario de contacto
+
+El formulario envía los mensajes a info@tiquiciatech.com por medio de [FormSubmit](https://formsubmit.co), un servicio gratuito que no requiere cuenta.
+
+**Activación (una sola vez):** el primer mensaje enviado desde el sitio publicado no llega como mensaje; FormSubmit envía a info@tiquiciatech.com un correo con un enlace de activación. Después de abrir ese enlace, todos los mensajes llegan normalmente.
+
+Para cambiar el correo de destino, cámbielo en `index.html` (atributo `action` del formulario) y en `script.js` (constante `ENDPOINT`).
+
+## Agregar un proyecto nuevo
+
+En `index.html`, dentro de `<div class="projects">`, copie un bloque `<article class="project">…</article>` y cambie el nombre y la descripción.
