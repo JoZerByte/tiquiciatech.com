@@ -128,6 +128,23 @@ a { color: inherit; }
 }
 .chip-label { font: 800 40px var(--display); fill: var(--cobre); letter-spacing: -0.04em; }
 
+/* Página interior (TrulySense) */
+.hero-by { font-weight: 600; color: #ffd9a3; margin-bottom: 14px; }
+.hero-page h1 { max-width: 16ch; font-size: clamp(2.6rem, 7.4vw, 5.6rem); }
+.sense { display: block; width: 100%; max-width: 760px; height: auto; margin-top: clamp(36px, 6vw, 64px); }
+.sense-caption { margin: 14px 0 clamp(36px, 5vw, 64px); color: #cfe0da; font-size: .98rem; }
+.uses {
+  list-style: none; padding: 0; margin: clamp(32px, 5vw, 52px) 0 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px clamp(28px, 5vw, 64px);
+}
+.uses li { padding-left: 22px; position: relative; color: var(--tinta-suave); max-width: 46ch; }
+.uses li::before {
+  content: ""; position: absolute; left: 0; top: .5em; width: 10px; height: 10px; border-radius: 50%;
+  border: 2.5px solid var(--cobre);
+}
+.uses strong { color: var(--tinta); font-weight: 600; }
+.cta-row { margin-top: 30px; }
+
 /* ---------- Secciones ---------- */
 
 .block { padding: clamp(64px, 10vw, 128px) 0; }
@@ -314,7 +331,7 @@ form .btn { justify-self: start; }
 
 /* ---------- Pantallas pequeñas ---------- */
 @media (max-width: 760px) {
-  .services li, .contact-grid, .case-cols, .caps, .modules { grid-template-columns: 1fr; }
+  .services li, .contact-grid, .case-cols, .caps, .modules, .uses { grid-template-columns: 1fr; }
   .flow { grid-template-columns: 1fr; justify-items: stretch; }
   .flow-link { height: 70px; place-items: center start; }
   .flow-link span { padding: 0 0 0 calc(50% + 16px); text-align: left; }

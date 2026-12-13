@@ -14,4 +14,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/"/>
   </url>
+  <url>
+    <loc>https://tiquiciatech.com/trulysense/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/trulysense/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/trulysense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/trulysense/"/>
+  </url>
+  <url>
+    <loc>https://tiquiciatech.com/en/trulysense/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/trulysense/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/trulysense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/trulysense/"/>
+  </url>
 </urlset>

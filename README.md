@@ -10,6 +10,7 @@ Sitio web de Tiquicia Tech S.A. Es un sitio estático (HTML, CSS y JavaScript, s
 | `styles.css` | Colores, tipografías y diseño. Los colores están al inicio, en `:root` |
 | `script.js` | Envío del formulario de contacto |
 | `en/index.html` | Versión en inglés. Cada cambio de texto en `index.html` debe repetirse aquí |
+| `trulysense/index.html`, `en/trulysense/index.html` | Página de TrulySense Technology en español e inglés. trulysense.com reenvía a esta página |
 | `sitemap.xml`, `robots.txt` | Indican a los buscadores qué páginas existen |
 | `og.png`, `logo.png` | Imagen al compartir el enlace y logo para buscadores |
 | `gracias.html` | Página que se muestra tras enviar el formulario sin JavaScript |
