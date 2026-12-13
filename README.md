@@ -44,7 +44,7 @@ Para cambiar el correo de destino, cámbielo en `index.html` (atributo `action` 
 
 ## Agregar un proyecto nuevo
 
-En `index.html`, dentro de `<div class="projects">`, copie un bloque `<article class="project">…</article>` y cambie el nombre y la descripción.
+En `index.html`, sección `id="trabajo"`, copie un bloque `<article class="case">…</article>` (el de Doctor Eléctrico es el más simple) y cambie los textos. Repita el cambio en `en/index.html`.
 
 ## SEO
 

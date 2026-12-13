@@ -231,20 +231,86 @@
     <section class="block work" id="work">
       <div class="wrap">
         <h2>Products that run on our software</h2>
-        <p class="intro">Geeky Feeder and Doctor Eléctrico are our first clients. All of their software was designed and developed at Tiquicia Tech.</p>
+        <p class="intro">Two projects built end to end at Tiquicia Tech. One connects hardware to apps; the other runs the entire operation of a business.</p>
 
-        <div class="projects">
-          <article class="project">
+        <article class="case case-device" id="geeky-feeder">
+          <header class="case-head">
+            <p class="case-kind">A platform for controlling hardware remotely</p>
             <h3>Geeky Feeder</h3>
-            <p>We created all of the software behind Geeky Feeder: from what runs on the device to what its customers use.</p>
-            <p class="role">The product’s entire software</p>
-          </article>
-          <article class="project">
+            <p class="case-sum">Geeky Feeder started as a smart pet feeder. What we built underneath is a complete platform for controlling a physical device from anywhere in the world: the software on the device, the cloud service, the iOS and Android apps and a web admin console.</p>
+          </header>
+
+          <div class="case-cols">
+            <div>
+              <h4>The problem: the device lives behind NAT</h4>
+              <p>A device installed in a home or an office sits inside a private network. The router uses NAT (Network Address Translation): it shares one public address among every device on the network, so there is no direct path from the internet to any one of them. The usual workaround, opening ports on the router, is hard for the user and a security risk.</p>
+            </div>
+            <div>
+              <h4>How we solve it</h4>
+              <p>The device does not wait to be called. It opens an outbound, encrypted connection to our cloud service and keeps it alive. The apps talk to that same service, which bridges both directions. Nobody has to open ports or touch the router settings.</p>
+            </div>
+          </div>
+
+          <ol class="flow" aria-label="How a command travels between the device and the apps">
+            <li class="flow-node flow-private">
+              <span class="flow-tag">Private network, behind NAT</span>
+              <strong>Device</strong>
+              <span>Sensors, motors, camera</span>
+            </li>
+            <li class="flow-link"><span>Outbound encrypted connection</span></li>
+            <li class="flow-node">
+              <strong>Cloud service</strong>
+              <span>Bridge, data and security</span>
+            </li>
+            <li class="flow-link flow-both"><span>Commands and data</span></li>
+            <li class="flow-node">
+              <strong>Apps</strong>
+              <span>iOS, Android, web</span>
+            </li>
+          </ol>
+
+          <h4>What you can do with the device</h4>
+          <ul class="caps">
+                <li><strong>Control it in real time.</strong> A command from iOS, Android or the web reaches the device right away, and the app confirms whether it ran.</li>
+                <li><strong>Send it information.</strong> Settings and schedules that the device stores and follows on its own, even when the internet is down.</li>
+                <li><strong>Pull information out.</strong> Events, sensor readings and device status, with history and push notifications.</li>
+                <li><strong>Watch live video.</strong> The device camera streams to the app, also without opening ports.</li>
+                <li><strong>Update it remotely.</strong> New software versions, digitally signed, with automatic rollback if something fails.</li>
+                <li><strong>Install it without a technician.</strong> The user scans a QR code and the app connects the device to Wi-Fi.</li>
+                <li><strong>Control it by voice.</strong> Integration with Siri, Alexa and Google Home.</li>
+          </ul>
+
+          <div class="case-note">
+            <h4>The same foundation for other hardware</h4>
+            <p>The feeder is only the first product. The same architecture works for any equipment that has to be controlled or monitored remotely: sensors, dispensers, access control, machinery or measuring equipment. We adapt the device software, the cloud and the apps to what your product needs.</p>
+          </div>
+        </article>
+
+        <article class="case case-business" id="doctor-electrico">
+          <header class="case-head">
+            <p class="case-kind">A complete management system for a business</p>
             <h3>Doctor Eléctrico</h3>
-            <p>We created all of the software behind Doctor Eléctrico, designed and developed end to end by our team.</p>
-            <p class="role">The product’s entire software</p>
-          </article>
-        </div>
+            <p class="case-sum"><a href="https://www.drelectrico.com/" rel="noopener">Dr. Eléctrico</a> is an electric and hybrid vehicle workshop in Costa Rica. We built the system the whole business runs on: from the moment a customer books an appointment to the electronic invoice, payroll and the reports for the accountant. It works on desktop, tablet and phone, in Spanish and English.</p>
+          </header>
+
+          <ul class="modules">
+                <li><strong>Workshop operations.</strong> Vehicle check-in with photos and signature, work orders, checklists per service type, labor time tracking and an appointment calendar.</li>
+                <li><strong>Electronic invoicing.</strong> Invoices, credit and debit notes and receipts filed with Costa Rica’s tax authority, in colones and US dollars, with partial payments.</li>
+                <li><strong>Quotes and pro formas.</strong> The customer receives them by link and approves all or part of the work from their phone.</li>
+                <li><strong>Inventory and purchasing.</strong> Stock, movements, restocking, suppliers, import costing and accounts payable.</li>
+                <li><strong>Human resources.</strong> Payroll, salary history, vacation and leave, and roles with different permissions for each person.</li>
+                <li><strong>Accounting and banking.</strong> Chart of accounts, general ledger, bank reconciliation, fixed assets, expenses and accounts receivable.</li>
+                <li><strong>Reports.</strong> Tax filings (VAT, D-151, D-270), financial statements, margins and a calendar of obligations.</li>
+                <li><strong>Customer portal.</strong> Appointment booking, vehicle reports, certificates, service history and remote signature, all by link with no account needed.</li>
+                <li><strong>Automatic communication.</strong> Confirmation emails, vehicle-ready notices, maintenance reminders and campaigns.</li>
+                <li><strong>Artificial intelligence.</strong> Reading the VIN from a photo and help with writing reports.</li>
+          </ul>
+
+          <div class="case-note">
+            <h4>The same approach for another industry</h4>
+            <p>This system was built around the way a workshop works, but the pieces are the ones every company needs: operations, invoicing, inventory, staff and reports in one place. We assemble them around each client’s business.</p>
+          </div>
+        </article>
 
         <p class="next">The next one could be yours. <a href="#contact">Tell us what you need to build</a>.</p>
       </div>

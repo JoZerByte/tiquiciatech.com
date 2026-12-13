@@ -231,20 +231,86 @@
     <section class="block work" id="trabajo">
       <div class="wrap">
         <h2>Productos que funcionan con nuestro software</h2>
-        <p class="intro">Geeky Feeder y Doctor Eléctrico son nuestros primeros clientes. Todo su software fue diseñado y desarrollado en Tiquicia Tech.</p>
+        <p class="intro">Dos proyectos construidos de principio a fin en Tiquicia Tech. Uno conecta hardware con apps; el otro lleva la operación completa de una empresa.</p>
 
-        <div class="projects">
-          <article class="project">
+        <article class="case case-device" id="geeky-feeder">
+          <header class="case-head">
+            <p class="case-kind">Plataforma para controlar hardware a distancia</p>
             <h3>Geeky Feeder</h3>
-            <p>Somos los creadores de todo el software de Geeky Feeder: desde lo que corre en el equipo hasta lo que usan sus clientes.</p>
-            <p class="role">Software completo del producto</p>
-          </article>
-          <article class="project">
+            <p class="case-sum">Geeky Feeder nació como un comedero inteligente para mascotas. Lo que construimos por debajo es una plataforma completa para controlar un dispositivo físico desde cualquier parte del mundo: el software del equipo, el servicio en la nube, las apps para iOS y Android y una consola web de administración.</p>
+          </header>
+
+          <div class="case-cols">
+            <div>
+              <h4>El problema: el dispositivo vive detrás de un NAT</h4>
+              <p>Un equipo instalado en una casa o en una empresa queda dentro de una red privada. El router usa NAT (Network Address Translation): comparte una sola dirección pública entre todos los aparatos de la red, así que desde internet no hay un camino directo hacia uno en particular. La salida habitual, abrir puertos en el router, es difícil para el usuario y un riesgo de seguridad.</p>
+            </div>
+            <div>
+              <h4>Cómo lo resolvemos</h4>
+              <p>El dispositivo no espera a que lo llamen. Es él quien abre una conexión saliente y cifrada hacia nuestro servicio en la nube y la mantiene activa. Las apps hablan con ese mismo servicio, que hace de puente en los dos sentidos. Nadie tiene que abrir puertos ni tocar la configuración del router.</p>
+            </div>
+          </div>
+
+          <ol class="flow" aria-label="Cómo viaja una orden entre el dispositivo y las apps">
+            <li class="flow-node flow-private">
+              <span class="flow-tag">Red privada, detrás del NAT</span>
+              <strong>Dispositivo</strong>
+              <span>Sensores, motores, cámara</span>
+            </li>
+            <li class="flow-link"><span>Conexión saliente cifrada</span></li>
+            <li class="flow-node">
+              <strong>Servicio en la nube</strong>
+              <span>Puente, datos y seguridad</span>
+            </li>
+            <li class="flow-link flow-both"><span>Órdenes y datos</span></li>
+            <li class="flow-node">
+              <strong>Apps</strong>
+              <span>iOS, Android, web</span>
+            </li>
+          </ol>
+
+          <h4>Lo que se puede hacer con el dispositivo</h4>
+          <ul class="caps">
+                <li><strong>Controlarlo en tiempo real.</strong> Una orden desde iOS, Android o la web llega al equipo en el momento, y la app confirma si se ejecutó.</li>
+                <li><strong>Enviarle información.</strong> Configuración y horarios que el equipo guarda y cumple por sí solo, aunque se caiga internet.</li>
+                <li><strong>Extraer información.</strong> Eventos, lecturas de sensores y estado del equipo, con historial y notificaciones al teléfono.</li>
+                <li><strong>Ver video en vivo.</strong> La cámara del equipo se ve desde la app, también sin abrir puertos.</li>
+                <li><strong>Actualizarlo a distancia.</strong> Versiones nuevas del software con firma digital y reversión automática si algo falla.</li>
+                <li><strong>Instalarlo sin técnico.</strong> El usuario escanea un código QR y la app conecta el equipo al Wi-Fi.</li>
+                <li><strong>Controlarlo por voz.</strong> Integración con Siri, Alexa y Google Home.</li>
+          </ul>
+
+          <div class="case-note">
+            <h4>La misma base para otro hardware</h4>
+            <p>El comedero es solo el primer producto. La misma arquitectura sirve para cualquier equipo que haya que controlar o monitorear a distancia: sensores, dispensadores, controles de acceso, maquinaria o equipos de medición. Adaptamos el software del dispositivo, la nube y las apps a lo que su producto necesite.</p>
+          </div>
+        </article>
+
+        <article class="case case-business" id="doctor-electrico">
+          <header class="case-head">
+            <p class="case-kind">Sistema de gestión completo para una empresa</p>
             <h3>Doctor Eléctrico</h3>
-            <p>Somos los creadores de todo el software de Doctor Eléctrico, diseñado y desarrollado de principio a fin por nuestro equipo.</p>
-            <p class="role">Software completo del producto</p>
-          </article>
-        </div>
+            <p class="case-sum"><a href="https://www.drelectrico.com/" rel="noopener">Dr. Eléctrico</a> es un taller de vehículos eléctricos e híbridos en Costa Rica. Construimos el sistema con el que opera todo el negocio: desde que el cliente pide una cita hasta la factura electrónica, la planilla y los reportes para el contador. Funciona en computadora, tableta y teléfono, en español e inglés.</p>
+          </header>
+
+          <ul class="modules">
+                <li><strong>Operación del taller.</strong> Recepción del vehículo con fotos y firma, órdenes de trabajo, listas de revisión por tipo de servicio, control de tiempos de mano de obra y agenda de citas.</li>
+                <li><strong>Facturación electrónica.</strong> Facturas, notas de crédito y débito y recibos emitidos ante el Ministerio de Hacienda de Costa Rica, en colones y dólares, con cobros y pagos parciales.</li>
+                <li><strong>Presupuestos y proformas.</strong> El cliente los recibe por enlace y aprueba todo o una parte desde su teléfono.</li>
+                <li><strong>Inventario y compras.</strong> Existencias, movimientos, reposición, proveedores, costeo de importaciones y cuentas por pagar.</li>
+                <li><strong>Recursos humanos.</strong> Planilla, historial de salarios, vacaciones y permisos, y roles con permisos distintos para cada persona.</li>
+                <li><strong>Contabilidad y bancos.</strong> Catálogo de cuentas, libro mayor, conciliación bancaria, activos fijos, gastos y cuentas por cobrar.</li>
+                <li><strong>Reportes.</strong> Declaraciones fiscales (IVA, D-151, D-270), estados financieros, márgenes y un calendario de obligaciones.</li>
+                <li><strong>Portal para el cliente.</strong> Reserva de citas, informes del vehículo, certificados, historial y firma a distancia, todo por enlace y sin crear cuenta.</li>
+                <li><strong>Comunicación automática.</strong> Correos de confirmación, avisos de vehículo listo, recordatorios de mantenimiento y campañas.</li>
+                <li><strong>Inteligencia artificial.</strong> Lectura del número VIN a partir de una foto y ayuda para redactar los informes.</li>
+          </ul>
+
+          <div class="case-note">
+            <h4>El mismo enfoque para otra industria</h4>
+            <p>Este sistema se construyó alrededor de la forma de trabajar de un taller, pero las piezas son las de cualquier empresa: operación, facturación, inventario, personal y reportes en un solo lugar. Las armamos según el negocio de cada cliente.</p>
+          </div>
+        </article>
 
         <p class="next">El siguiente puede ser el suyo. <a href="#contacto">Cuéntenos qué necesita construir</a>.</p>
       </div>
