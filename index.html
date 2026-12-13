@@ -247,68 +247,12 @@
             <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Reproducir video</span>
           </a>
 
-          <div class="case-cols">
-            <div>
-              <h4>El problema: el dispositivo vive detrás de un NAT</h4>
-              <p>Un equipo instalado en una casa o en una empresa queda dentro de una red privada. El router usa NAT (Network Address Translation): comparte una sola dirección pública entre todos los aparatos de la red, así que desde internet no hay un camino directo hacia uno en particular. La salida habitual, abrir puertos en el router, es difícil para el usuario y un riesgo de seguridad.</p>
-            </div>
-            <div>
-              <h4>Cómo lo resolvemos</h4>
-              <p>El dispositivo no espera a que lo llamen. Es él quien abre una conexión saliente y cifrada hacia nuestro servicio en la nube y la mantiene activa. Las apps hablan con ese mismo servicio, que hace de puente en los dos sentidos. Nadie tiene que abrir puertos ni tocar la configuración del router.</p>
-            </div>
-          </div>
-
-          <ol class="flow" aria-label="Cómo viaja una orden entre el dispositivo y las apps">
-            <li class="flow-node flow-private">
-              <span class="flow-tag">Red privada, detrás del NAT</span>
-              <strong>Dispositivo</strong>
-              <span>Sensores, motores, cámara</span>
-            </li>
-            <li class="flow-link"><span>Conexión saliente cifrada</span></li>
-            <li class="flow-node">
-              <strong>Servicio en la nube</strong>
-              <span>Puente, datos y seguridad</span>
-            </li>
-            <li class="flow-link flow-both"><span>Órdenes y datos</span></li>
-            <li class="flow-node">
-              <strong>Apps</strong>
-              <span>iOS, Android, web</span>
-            </li>
-          </ol>
-
-          <h4>Lo que se puede hacer con el dispositivo</h4>
-          <ul class="feats">
-            <li>
-              <h5>Controlarlo en tiempo real</h5>
-              <p>Una orden desde iOS, Android o la web llega al equipo en el momento, y la app confirma si se ejecutó.</p>
-            </li>
-            <li>
-              <h5>Enviarle información</h5>
-              <p>Configuración y horarios que el equipo guarda y cumple por sí solo, aunque se caiga internet.</p>
-            </li>
-            <li>
-              <h5>Extraer información</h5>
-              <p>Eventos, lecturas de sensores y estado del equipo, con historial y notificaciones al teléfono.</p>
-            </li>
-          </ul>
-          <p class="also">Y además</p>
-          <ul class="caps">
-            <li><strong>Ver video en vivo.</strong> La cámara del equipo se ve desde la app, también sin abrir puertos.</li>
-            <li><strong>Actualizarlo a distancia.</strong> Versiones nuevas del software con firma digital y reversión automática si algo falla.</li>
-            <li><strong>Instalarlo sin técnico.</strong> El usuario escanea un código QR y la app conecta el equipo al Wi-Fi.</li>
-            <li><strong>Controlarlo por voz.</strong> Integración con Siri, Alexa y Google Home.</li>
-          </ul>
-
-          <div class="case-note">
-            <h4>TrulySense Technology</h4>
-            <p>También creamos TrulySense, la tecnología con la que el equipo sabe cuánta comida queda y si la mascota realmente comió. Usa dos sensores Time of Flight, que miden distancias con un haz de luz y sin tocar el alimento: uno lee el nivel dentro del tanque y el otro lee el plato por fuera. Al comparar las lecturas antes y después de servir, el sistema distingue entre comida servida y comida consumida, y avisa a la app. <a href="trulysense/">Conozca TrulySense</a>.</p>
-          </div>
-
-          <div class="case-note">
-            <h4>La misma base para otro hardware</h4>
-            <p>El comedero es solo el primer producto. La misma arquitectura sirve para cualquier equipo que haya que controlar o monitorear a distancia: sensores, dispensadores, controles de acceso, maquinaria o equipos de medición. Adaptamos el software del dispositivo, la nube y las apps a lo que su producto necesite.</p>
-            <p class="cta-row"><a class="btn btn-primary" href="#contacto">Hablemos de su equipo</a></p>
-          </div>
+          <h4>El reto: llegar a un equipo detrás de un NAT</h4>
+          <p class="case-short">Un equipo instalado en una casa o una empresa queda dentro de una red privada, sin camino directo desde internet. Lo resolvimos sin abrir puertos: el dispositivo abre una conexión saliente y cifrada hacia la nube, y las apps lo controlan por ahí. Incluye <a href="trulysense/">TrulySense Technology</a>, nuestra medición por sensores.</p>
+          <p class="cta-row">
+            <a class="btn btn-primary" href="geekyfeeder/">Ver cómo funciona GeekyFeeder</a>
+            <a class="btn btn-ghost" href="#contacto">Hablemos de su equipo</a>
+          </p>
         </article>
 
         <article class="case case-business" id="doctor-electrico">

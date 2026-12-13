@@ -304,6 +304,12 @@ a { color: inherit; }
 }
 .case-note p { max-width: 68ch; }
 .case-note p + p { margin-top: 12px; }
+.case-short { max-width: 64ch; }
+.case .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.case a.btn-ghost { color: var(--papel); }
+.case-full { margin-top: 0; }
+.case-full > .case-cols h4 { margin-top: 0; }
+.hero .video { max-width: 920px; margin-bottom: clamp(36px, 5vw, 64px); }
 .case .cta-row { margin-top: 26px; }
 
 .next { margin-top: clamp(32px, 4vw, 48px); font-size: 1.15rem; }

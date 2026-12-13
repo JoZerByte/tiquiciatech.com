@@ -28,4 +28,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/trulysense/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/trulysense/"/>
   </url>
+  <url>
+    <loc>https://tiquiciatech.com/geekyfeeder/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/geekyfeeder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/geekyfeeder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/geekyfeeder/"/>
+  </url>
+  <url>
+    <loc>https://tiquiciatech.com/en/geekyfeeder/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/geekyfeeder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/geekyfeeder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/geekyfeeder/"/>
+  </url>
 </urlset>

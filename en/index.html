@@ -247,68 +247,12 @@
             <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play video</span>
           </a>
 
-          <div class="case-cols">
-            <div>
-              <h4>The problem: the device lives behind NAT</h4>
-              <p>A device installed in a home or an office sits inside a private network. The router uses NAT (Network Address Translation): it shares one public address among every device on the network, so there is no direct path from the internet to any one of them. The usual workaround, opening ports on the router, is hard for the user and a security risk.</p>
-            </div>
-            <div>
-              <h4>How we solve it</h4>
-              <p>The device does not wait to be called. It opens an outbound, encrypted connection to our cloud service and keeps it alive. The apps talk to that same service, which bridges both directions. Nobody has to open ports or touch the router settings.</p>
-            </div>
-          </div>
-
-          <ol class="flow" aria-label="How a command travels between the device and the apps">
-            <li class="flow-node flow-private">
-              <span class="flow-tag">Private network, behind NAT</span>
-              <strong>Device</strong>
-              <span>Sensors, motors, camera</span>
-            </li>
-            <li class="flow-link"><span>Outbound encrypted connection</span></li>
-            <li class="flow-node">
-              <strong>Cloud service</strong>
-              <span>Bridge, data and security</span>
-            </li>
-            <li class="flow-link flow-both"><span>Commands and data</span></li>
-            <li class="flow-node">
-              <strong>Apps</strong>
-              <span>iOS, Android, web</span>
-            </li>
-          </ol>
-
-          <h4>What you can do with the device</h4>
-          <ul class="feats">
-            <li>
-              <h5>Control it in real time</h5>
-              <p>A command from iOS, Android or the web reaches the device right away, and the app confirms whether it ran.</p>
-            </li>
-            <li>
-              <h5>Send it information</h5>
-              <p>Settings and schedules that the device stores and follows on its own, even when the internet is down.</p>
-            </li>
-            <li>
-              <h5>Pull information out</h5>
-              <p>Events, sensor readings and device status, with history and push notifications.</p>
-            </li>
-          </ul>
-          <p class="also">And also</p>
-          <ul class="caps">
-            <li><strong>Watch live video.</strong> The device camera streams to the app, also without opening ports.</li>
-            <li><strong>Update it remotely.</strong> New software versions, digitally signed, with automatic rollback if something fails.</li>
-            <li><strong>Install it without a technician.</strong> The user scans a QR code and the app connects the device to Wi-Fi.</li>
-            <li><strong>Control it by voice.</strong> Integration with Siri, Alexa and Google Home.</li>
-          </ul>
-
-          <div class="case-note">
-            <h4>TrulySense Technology</h4>
-            <p>We also created TrulySense, the technology that lets the device know how much food is left and whether the pet actually ate. It uses two Time of Flight sensors, which measure distance with a beam of light and never touch the food: one reads the level inside the tank and the other reads the bowl from outside. By comparing readings before and after serving, the system tells food served apart from food eaten, and notifies the app. <a href="trulysense/">Learn about TrulySense</a>.</p>
-          </div>
-
-          <div class="case-note">
-            <h4>The same foundation for other hardware</h4>
-            <p>The feeder is only the first product. The same architecture works for any equipment that has to be controlled or monitored remotely: sensors, dispensers, access control, machinery or measuring equipment. We adapt the device software, the cloud and the apps to what your product needs.</p>
-            <p class="cta-row"><a class="btn btn-primary" href="#contact">Let’s talk about your device</a></p>
-          </div>
+          <h4>The challenge: reaching a device behind NAT</h4>
+          <p class="case-short">A device installed in a home or an office sits inside a private network, with no direct path from the internet. We solved it without opening ports: the device opens an outbound, encrypted connection to the cloud, and the apps control it through there. It includes <a href="trulysense/">TrulySense Technology</a>, our sensor-based measurement.</p>
+          <p class="cta-row">
+            <a class="btn btn-primary" href="geekyfeeder/">See how GeekyFeeder works</a>
+            <a class="btn btn-ghost" href="#contact">Let’s talk about your device</a>
+          </p>
         </article>
 
         <article class="case case-business" id="doctor-electrico">
