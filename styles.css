@@ -195,6 +195,20 @@ a { color: inherit; }
 }
 .case p { color: rgba(238, 243, 241, .86); }
 
+/* Video: miniatura que carga el reproductor al hacer clic */
+.video {
+  display: block; position: relative; margin-top: clamp(28px, 4vw, 44px);
+  aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #0a2a24;
+}
+.video img, .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+.video-play {
+  position: absolute; left: 20px; bottom: 20px;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--cobre); color: #1c1205; font-weight: 600; padding: 12px 20px 12px 14px; border-radius: 999px;
+}
+.video-play svg { width: 22px; height: 22px; }
+.video:hover .video-play { background: #dba05c; }
+
 .case-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 5vw, 64px); }
 .case-cols p { max-width: 52ch; }
 

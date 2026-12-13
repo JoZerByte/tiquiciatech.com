@@ -6,6 +6,24 @@
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
+  // Video: la miniatura se cambia por el reproductor de YouTube solo cuando la persona hace clic.
+  // Sin JavaScript, el enlace abre el video en YouTube.
+  document.querySelectorAll('a.video[data-video]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.video + '?autoplay=1&rel=0';
+      frame.title = link.dataset.title;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      var box = document.createElement('div');
+      box.className = 'video';
+      box.appendChild(frame);
+      link.replaceWith(box);
+      frame.focus();
+    });
+  });
+
   var form = document.getElementById('contact-form');
   if (!form || !window.fetch) return;
 
