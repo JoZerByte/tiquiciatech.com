@@ -64,7 +64,7 @@
       </a>
       <nav aria-label="Principal">
         <a href="../#servicios">Servicios</a>
-        <a href="../#trabajo">Trabajo</a>
+        <a href="../#trabajo" aria-current="true">Trabajo</a>
         <a class="nav-lang" href="../en/geekyfeeder/" lang="en" hreflang="en" aria-label="English"><span class="lang-full">English</span><span class="lang-short">EN</span></a>
         <a class="nav-cta" href="../#contacto">Escríbanos</a>
       </nav>
@@ -73,14 +73,10 @@
 
   <div class="board">
     <section class="hero hero-page">
+      <a class="crumb" href="../#trabajo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Trabajo</a>
       <h1>GeekyFeeder</h1>
       <p class="hero-by">Plataforma para controlar hardware a distancia</p>
-      <p class="lead">GeekyFeeder nació como un comedero inteligente para mascotas. Lo que construimos por debajo es una plataforma completa para controlar un dispositivo físico desde cualquier parte del mundo: el software del equipo, el servicio en la nube, las apps para iOS y Android y una consola web de administración.</p>
-
-      <a class="video" href="https://www.youtube.com/watch?v=6sK5X91M0bE" data-video="6sK5X91M0bE" data-title="Video: GeekyFeeder, comedero inteligente impreso en 3D" rel="noopener" aria-label="Reproducir video: GeekyFeeder">
-        <img src="https://i.ytimg.com/vi/6sK5X91M0bE/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
-        <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Reproducir video</span>
-      </a>
+      <p class="lead">Un comedero inteligente para mascotas y, por debajo, una plataforma completa para controlar un dispositivo físico desde cualquier parte del mundo.</p>
     </section>
   </div>
 
@@ -90,11 +86,11 @@
         <article class="case case-device case-full">
           <div class="case-cols">
             <div>
-              <h4>El problema: el dispositivo vive detrás de un NAT</h4>
+              <h2>El problema: el dispositivo vive detrás de un NAT</h2>
               <p>Un equipo instalado en una casa o en una empresa queda dentro de una red privada. El router usa NAT (Network Address Translation): comparte una sola dirección pública entre todos los aparatos de la red, así que desde internet no hay un camino directo hacia uno en particular. La salida habitual, abrir puertos en el router, es difícil para el usuario y un riesgo de seguridad.</p>
             </div>
             <div>
-              <h4>Cómo lo resolvemos</h4>
+              <h2>Cómo lo resolvemos</h2>
               <p>El dispositivo no espera a que lo llamen. Es él quien abre una conexión saliente y cifrada hacia nuestro servicio en la nube y la mantiene activa. Las apps hablan con ese mismo servicio, que hace de puente en los dos sentidos. Nadie tiene que abrir puertos ni tocar la configuración del router.</p>
             </div>
           </div>
@@ -117,18 +113,18 @@
             </li>
           </ol>
 
-          <h4>Lo que se puede hacer con el dispositivo</h4>
+          <h2>Lo que se puede hacer con el dispositivo</h2>
           <ul class="feats">
             <li>
-              <h5>Controlarlo en tiempo real</h5>
+              <h3>Controlarlo en tiempo real</h3>
               <p>Una orden desde iOS, Android o la web llega al equipo en el momento, y la app confirma si se ejecutó.</p>
             </li>
             <li>
-              <h5>Enviarle información</h5>
+              <h3>Enviarle información</h3>
               <p>Configuración y horarios que el equipo guarda y cumple por sí solo, aunque se caiga internet.</p>
             </li>
             <li>
-              <h5>Extraer información</h5>
+              <h3>Extraer información</h3>
               <p>Eventos, lecturas de sensores y estado del equipo, con historial y notificaciones al teléfono.</p>
             </li>
           </ul>
@@ -140,17 +136,34 @@
             <li><strong>Controlarlo por voz.</strong> Integración con Siri, Alexa y Google Home.</li>
           </ul>
 
+          <h2>El producto funcionando</h2>
+          <a class="video" href="https://www.youtube.com/watch?v=6sK5X91M0bE" data-video="6sK5X91M0bE" data-title="Video: GeekyFeeder, comedero inteligente impreso en 3D" rel="noopener" aria-label="Reproducir video: GeekyFeeder">
+            <img src="https://i.ytimg.com/vi/6sK5X91M0bE/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Reproducir video</span>
+          </a>
+
           <div class="case-note">
-            <h4>TrulySense Technology</h4>
+            <h2>TrulySense Technology</h2>
             <p>También creamos TrulySense, la tecnología con la que el equipo sabe cuánta comida queda y si la mascota realmente comió. Usa dos sensores Time of Flight, que miden distancias con un haz de luz y sin tocar el alimento: uno lee el nivel dentro del tanque y el otro lee el plato por fuera. Al comparar las lecturas antes y después de servir, el sistema distingue entre comida servida y comida consumida, y avisa a la app. <a href="../trulysense/">Conozca TrulySense</a>.</p>
           </div>
 
           <div class="case-note">
-            <h4>La misma base para otro hardware</h4>
+            <h2>La misma base para otro hardware</h2>
             <p>El comedero es solo el primer producto. La misma arquitectura sirve para cualquier equipo que haya que controlar o monitorear a distancia: sensores, dispensadores, controles de acceso, maquinaria o equipos de medición. Adaptamos el software del dispositivo, la nube y las apps a lo que su producto necesite.</p>
             <p class="cta-row"><a class="btn btn-primary" href="../#contacto">Hablemos de su equipo</a></p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>Más trabajo</h2>
+        <ul class="more">
+          <li><a href="../drelectrico/"><strong>Dr.Eléctrico</strong><span>Sistema de gestión completo para una empresa</span></a></li>
+          <li><a href="../trulysense/"><strong>TrulySense Technology</strong><span>Medición con sensores Time of Flight</span></a></li>
+        </ul>
+        <p class="next">¿Tiene un proyecto parecido? <a href="../#contacto">Escríbanos</a> o envíe un correo a <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a>.</p>
       </div>
     </section>
   </main>
@@ -158,7 +171,13 @@
   <footer class="foot">
     <div class="wrap foot-row">
       <p>© <span id="year">2026</span> Tiquicia Tech S.A. Costa Rica.</p>
-      <p><a href="../en/geekyfeeder/" lang="en" hreflang="en">English</a> &nbsp; <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a></p>
+      <nav aria-label="Pie de página">
+        <a href="../geekyfeeder/">GeekyFeeder</a>
+        <a href="../drelectrico/">Dr.Eléctrico</a>
+        <a href="../trulysense/">TrulySense</a>
+        <a href="../en/geekyfeeder/" lang="en" hreflang="en">English</a>
+        <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a>
+      </nav>
     </div>
   </footer>
 

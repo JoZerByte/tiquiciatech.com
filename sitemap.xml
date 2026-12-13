@@ -42,4 +42,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/geekyfeeder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/geekyfeeder/"/>
   </url>
+  <url>
+    <loc>https://tiquiciatech.com/drelectrico/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/drelectrico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/drelectrico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/drelectrico/"/>
+  </url>
+  <url>
+    <loc>https://tiquiciatech.com/en/drelectrico/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiquiciatech.com/drelectrico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiquiciatech.com/en/drelectrico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiquiciatech.com/drelectrico/"/>
+  </url>
 </urlset>

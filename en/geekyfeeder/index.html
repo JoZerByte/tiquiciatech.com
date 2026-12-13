@@ -64,7 +64,7 @@
       </a>
       <nav aria-label="Main">
         <a href="../#services">Services</a>
-        <a href="../#work">Work</a>
+        <a href="../#work" aria-current="true">Work</a>
         <a class="nav-lang" href="../../geekyfeeder/" lang="es" hreflang="es" aria-label="Español"><span class="lang-full">Español</span><span class="lang-short">ES</span></a>
         <a class="nav-cta" href="../#contact">Write to us</a>
       </nav>
@@ -73,14 +73,10 @@
 
   <div class="board">
     <section class="hero hero-page">
+      <a class="crumb" href="../#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Work</a>
       <h1>GeekyFeeder</h1>
       <p class="hero-by">A platform for controlling hardware remotely</p>
-      <p class="lead">GeekyFeeder started as a smart pet feeder. What we built underneath is a complete platform for controlling a physical device from anywhere in the world: the software on the device, the cloud service, the iOS and Android apps and a web admin console.</p>
-
-      <a class="video" href="https://www.youtube.com/watch?v=6sK5X91M0bE" data-video="6sK5X91M0bE" data-title="Video: GeekyFeeder, 3D printed smart pet feeder" rel="noopener" aria-label="Play video: GeekyFeeder">
-        <img src="https://i.ytimg.com/vi/6sK5X91M0bE/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
-        <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play video</span>
-      </a>
+      <p class="lead">A smart pet feeder and, underneath, a complete platform for controlling a physical device from anywhere in the world.</p>
     </section>
   </div>
 
@@ -90,11 +86,11 @@
         <article class="case case-device case-full">
           <div class="case-cols">
             <div>
-              <h4>The problem: the device lives behind NAT</h4>
+              <h2>The problem: the device lives behind NAT</h2>
               <p>A device installed in a home or an office sits inside a private network. The router uses NAT (Network Address Translation): it shares one public address among every device on the network, so there is no direct path from the internet to any one of them. The usual workaround, opening ports on the router, is hard for the user and a security risk.</p>
             </div>
             <div>
-              <h4>How we solve it</h4>
+              <h2>How we solve it</h2>
               <p>The device does not wait to be called. It opens an outbound, encrypted connection to our cloud service and keeps it alive. The apps talk to that same service, which bridges both directions. Nobody has to open ports or touch the router settings.</p>
             </div>
           </div>
@@ -117,18 +113,18 @@
             </li>
           </ol>
 
-          <h4>What you can do with the device</h4>
+          <h2>What you can do with the device</h2>
           <ul class="feats">
             <li>
-              <h5>Control it in real time</h5>
+              <h3>Control it in real time</h3>
               <p>A command from iOS, Android or the web reaches the device right away, and the app confirms whether it ran.</p>
             </li>
             <li>
-              <h5>Send it information</h5>
+              <h3>Send it information</h3>
               <p>Settings and schedules that the device stores and follows on its own, even when the internet is down.</p>
             </li>
             <li>
-              <h5>Pull information out</h5>
+              <h3>Pull information out</h3>
               <p>Events, sensor readings and device status, with history and push notifications.</p>
             </li>
           </ul>
@@ -140,17 +136,34 @@
             <li><strong>Control it by voice.</strong> Integration with Siri, Alexa and Google Home.</li>
           </ul>
 
+          <h2>The product at work</h2>
+          <a class="video" href="https://www.youtube.com/watch?v=6sK5X91M0bE" data-video="6sK5X91M0bE" data-title="Video: GeekyFeeder, 3D printed smart pet feeder" rel="noopener" aria-label="Play video: GeekyFeeder">
+            <img src="https://i.ytimg.com/vi/6sK5X91M0bE/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play video</span>
+          </a>
+
           <div class="case-note">
-            <h4>TrulySense Technology</h4>
+            <h2>TrulySense Technology</h2>
             <p>We also created TrulySense, the technology that lets the device know how much food is left and whether the pet actually ate. It uses two Time of Flight sensors, which measure distance with a beam of light and never touch the food: one reads the level inside the tank and the other reads the bowl from outside. By comparing readings before and after serving, the system tells food served apart from food eaten, and notifies the app. <a href="../trulysense/">Learn about TrulySense</a>.</p>
           </div>
 
           <div class="case-note">
-            <h4>The same foundation for other hardware</h4>
+            <h2>The same foundation for other hardware</h2>
             <p>The feeder is only the first product. The same architecture works for any equipment that has to be controlled or monitored remotely: sensors, dispensers, access control, machinery or measuring equipment. We adapt the device software, the cloud and the apps to what your product needs.</p>
             <p class="cta-row"><a class="btn btn-primary" href="../#contact">Let’s talk about your device</a></p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>More work</h2>
+        <ul class="more">
+          <li><a href="../drelectrico/"><strong>Dr.Eléctrico</strong><span>A complete management system for a business</span></a></li>
+          <li><a href="../trulysense/"><strong>TrulySense Technology</strong><span>Measurement with Time of Flight sensors</span></a></li>
+        </ul>
+        <p class="next">Have a similar project? <a href="../#contact">Write to us</a> or email <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a>.</p>
       </div>
     </section>
   </main>
@@ -158,7 +171,13 @@
   <footer class="foot">
     <div class="wrap foot-row">
       <p>© <span id="year">2026</span> Tiquicia Tech S.A. Costa Rica.</p>
-      <p><a href="../../geekyfeeder/" lang="es" hreflang="es">Español</a> &nbsp; <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a></p>
+      <nav aria-label="Footer">
+        <a href="../geekyfeeder/">GeekyFeeder</a>
+        <a href="../drelectrico/">Dr.Eléctrico</a>
+        <a href="../trulysense/">TrulySense</a>
+        <a href="../../geekyfeeder/" lang="es" hreflang="es">Español</a>
+        <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a>
+      </nav>
     </div>
   </footer>
 

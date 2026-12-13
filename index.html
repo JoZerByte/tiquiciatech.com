@@ -200,8 +200,8 @@
         <!-- señales -->
         <g class="pulses" fill="#ffd9a3">
           <circle r="5"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#t1"/></animateMotion></circle>
-          <circle r="5"><animateMotion dur="4.1s" begin="0.8s" repeatCount="indefinite"><mpath href="#t2"/></animateMotion></circle>
-          <circle r="5"><animateMotion dur="2.6s" begin="1.5s" repeatCount="indefinite"><mpath href="#t3"/></animateMotion></circle>
+          <circle r="5"><animateMotion dur="4.1s" begin="-0.8s" repeatCount="indefinite"><mpath href="#t2"/></animateMotion></circle>
+          <circle r="5"><animateMotion dur="2.6s" begin="-1.5s" repeatCount="indefinite"><mpath href="#t3"/></animateMotion></circle>
         </g>
       </svg>
     </section>
@@ -232,7 +232,7 @@
 
     <section class="block work" id="trabajo">
       <div class="wrap">
-        <h2>Productos que funcionan con nuestro software</h2>
+        <h2>Lo que hemos construido</h2>
         <p class="intro">Dos proyectos construidos de principio a fin en Tiquicia Tech. Uno conecta hardware con apps; el otro lleva la operación completa de una empresa.</p>
 
         <article class="case case-device" id="geeky-feeder">
@@ -247,8 +247,25 @@
             <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Reproducir video</span>
           </a>
 
-          <h4>El reto: llegar a un equipo detrás de un NAT</h4>
-          <p class="case-short">Un equipo instalado en una casa o una empresa queda dentro de una red privada, sin camino directo desde internet. Lo resolvimos sin abrir puertos: el dispositivo abre una conexión saliente y cifrada hacia la nube, y las apps lo controlan por ahí. Incluye <a href="trulysense/">TrulySense Technology</a>, nuestra medición por sensores.</p>
+          <h4>El reto: controlar un equipo que está dentro de una red privada</h4>
+          <p class="case-short">Un equipo instalado en una casa o una empresa queda dentro de una red privada, detrás de lo que se conoce como NAT, sin camino directo desde internet. Lo resolvimos sin abrir puertos: el dispositivo abre una conexión saliente y cifrada hacia la nube, y las apps lo controlan por ahí. Incluye <a href="trulysense/">TrulySense Technology</a>, nuestra medición por sensores.</p>
+          <ol class="flow" aria-label="Cómo viaja una orden entre el dispositivo y las apps">
+            <li class="flow-node flow-private">
+              <span class="flow-tag">Red privada, detrás del NAT</span>
+              <strong>Dispositivo</strong>
+              <span>Sensores, motores, cámara</span>
+            </li>
+            <li class="flow-link"><span>Conexión saliente cifrada</span></li>
+            <li class="flow-node">
+              <strong>Servicio en la nube</strong>
+              <span>Puente, datos y seguridad</span>
+            </li>
+            <li class="flow-link flow-both"><span>Órdenes y datos</span></li>
+            <li class="flow-node">
+              <strong>Apps</strong>
+              <span>iOS, Android, web</span>
+            </li>
+          </ol>
           <p class="cta-row">
             <a class="btn btn-primary" href="geekyfeeder/">Ver cómo funciona GeekyFeeder</a>
             <a class="btn btn-ghost" href="#contacto">Hablemos de su equipo</a>
@@ -266,7 +283,7 @@
             <div>
               <h4>Lo que recibe el cliente del taller</h4>
               <p>Después de cada visita, el cliente recibe en su teléfono un reporte con el trabajo punto por punto, fotos del antes y el después, lo que necesita atención y cuándo le toca el próximo mantenimiento. El sistema lo arma con lo que el técnico registra en el taller.</p>
-              <p class="cta-row"><a class="btn btn-ghost" href="https://www.drelectrico.com/?ejemplo" target="_blank" rel="noopener">Ver un reporte de ejemplo</a></p>
+              <p class="cta-row"><a class="btn btn-ghost" href="https://www.drelectrico.com/?ejemplo" target="_blank" rel="noopener">Ver un reporte de ejemplo<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M10 7H6v11h11v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr"> (abre en otra pestaña)</span></a></p>
             </div>
             <figure>
               <img src="img/dr-electrico-reporte.jpg" alt="Reporte de mantenimiento de un Volkswagen ID.4: resumen del trabajo, alerta de revisión técnica vencida, puntos por vigilar, salud de la batería y próximo mantenimiento" width="784" height="1600" loading="lazy" decoding="async">
@@ -274,39 +291,25 @@
             </figure>
           </div>
 
-          <div class="groups">
-            <section>
-              <h4>Taller</h4>
-              <ul>
-                <li><strong>Operación del taller.</strong> Recepción del vehículo con fotos y firma, órdenes de trabajo, listas de revisión por tipo de servicio, control de tiempos de mano de obra y agenda de citas.</li>
-                <li><strong>Presupuestos y proformas.</strong> El cliente los recibe por enlace y aprueba todo o una parte desde su teléfono.</li>
-                <li><strong>Inventario y compras.</strong> Existencias, movimientos, reposición, proveedores, costeo de importaciones y cuentas por pagar.</li>
-                <li><strong>Inteligencia artificial.</strong> Lectura del número VIN a partir de una foto y ayuda para redactar los informes.</li>
-              </ul>
-            </section>
-            <section>
-              <h4>Finanzas y personal</h4>
-              <ul>
-                <li><strong>Facturación electrónica.</strong> Facturas, notas de crédito y débito y recibos emitidos ante el Ministerio de Hacienda de Costa Rica, en colones y dólares, con cobros y pagos parciales.</li>
-                <li><strong>Contabilidad y bancos.</strong> Catálogo de cuentas, libro mayor, conciliación bancaria, activos fijos, gastos y cuentas por cobrar.</li>
-                <li><strong>Recursos humanos.</strong> Planilla, historial de salarios, vacaciones y permisos, y roles con permisos distintos para cada persona.</li>
-                <li><strong>Reportes.</strong> Declaraciones fiscales (IVA, D-151, D-270), estados financieros, márgenes y un calendario de obligaciones.</li>
-              </ul>
-            </section>
-            <section>
-              <h4>Clientes</h4>
-              <ul>
-                <li><strong>Portal para el cliente.</strong> Reserva de citas, informes del vehículo, certificados, historial y firma a distancia, todo por enlace y sin crear cuenta.</li>
-                <li><strong>Comunicación automática.</strong> Correos de confirmación, avisos de vehículo listo, recordatorios de mantenimiento y campañas.</li>
-              </ul>
-            </section>
-          </div>
-
-          <div class="case-note">
-            <h4>El mismo enfoque para otra industria</h4>
-            <p>Este sistema se construyó alrededor de la forma de trabajar de un taller, pero las piezas son las de cualquier empresa: operación, facturación, inventario, personal y reportes en un solo lugar. Las armamos según el negocio de cada cliente.</p>
-            <p class="cta-row"><a class="btn btn-primary" href="#contacto">Hablemos de su sistema</a></p>
-          </div>
+          <h4>Un solo sistema para todo el negocio</h4>
+          <ul class="feats">
+            <li>
+              <h5>Operación del taller</h5>
+              <p>Citas, recepción del vehículo con fotos y firma, órdenes de trabajo, presupuestos e inventario.</p>
+            </li>
+            <li>
+              <h5>Facturación electrónica</h5>
+              <p>Facturas, notas y recibos emitidos ante el Ministerio de Hacienda, en colones y dólares.</p>
+            </li>
+            <li>
+              <h5>Finanzas y personal</h5>
+              <p>Contabilidad, bancos, planilla y las declaraciones fiscales para el contador.</p>
+            </li>
+          </ul>
+          <p class="cta-row">
+            <a class="btn btn-primary" href="drelectrico/">Ver todo lo que hace el sistema</a>
+            <a class="btn btn-ghost" href="#contacto">Hablemos de su sistema</a>
+          </p>
         </article>
 
         <p class="next">El siguiente puede ser el suyo. <a href="#contacto">Cuéntenos qué necesita construir</a>.</p>
@@ -321,7 +324,7 @@
           <p class="mail">También puede escribir directo a<br><a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a></p>
         </div>
 
-        <form id="contact-form" action="https://formsubmit.co/info@tiquiciatech.com" method="POST" novalidate>
+        <form id="contact-form" action="https://formsubmit.co/info@tiquiciatech.com" method="POST">
           <input type="hidden" name="_subject" value="Nuevo mensaje desde tiquiciatech.com">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
@@ -329,6 +332,7 @@
           <p class="hp" aria-hidden="true">
             <label>No llene este campo <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
           </p>
+          <p class="form-note">Todos los campos son obligatorios, salvo Empresa.</p>
 
           <div class="field">
             <label for="nombre">Nombre</label>
@@ -357,7 +361,13 @@
   <footer class="foot">
     <div class="wrap foot-row">
       <p>© <span id="year">2026</span> Tiquicia Tech S.A. Costa Rica.</p>
-      <p><a href="en/" lang="en" hreflang="en">English</a> &nbsp; <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a></p>
+      <nav aria-label="Pie de página">
+        <a href="geekyfeeder/">GeekyFeeder</a>
+        <a href="drelectrico/">Dr.Eléctrico</a>
+        <a href="trulysense/">TrulySense</a>
+        <a href="en/" lang="en" hreflang="en">English</a>
+        <a href="mailto:info@tiquiciatech.com">info@tiquiciatech.com</a>
+      </nav>
     </div>
   </footer>
 

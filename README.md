@@ -11,6 +11,7 @@ Sitio web de Tiquicia Tech S.A. Es un sitio estático (HTML, CSS y JavaScript, s
 | `script.js` | Envío del formulario de contacto |
 | `en/index.html` | Versión en inglés. Cada cambio de texto en `index.html` debe repetirse aquí |
 | `geekyfeeder/index.html`, `en/geekyfeeder/index.html` | Caso completo de GeekyFeeder. La portada solo lleva el resumen. geekyfeeder.com reenvía a esta página |
+| `drelectrico/index.html`, `en/drelectrico/index.html` | Caso completo de Dr.Eléctrico. La portada solo lleva el resumen |
 | `trulysense/index.html`, `en/trulysense/index.html` | Página de TrulySense Technology en español e inglés. trulysense.com reenvía a esta página |
 | `sitemap.xml`, `robots.txt` | Indican a los buscadores qué páginas existen |
 | `og.png`, `logo.png` | Imagen al compartir el enlace y logo para buscadores |

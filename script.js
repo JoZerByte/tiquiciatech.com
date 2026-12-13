@@ -34,21 +34,66 @@
   // Textos del formulario según el idioma de la página (<html lang>).
   var TEXTS = {
     es: {
+      required: { nombre: 'Escriba su nombre.', correo: 'Escriba su correo electrónico.', mensaje: 'Escriba su mensaje.' },
       email: 'Revise el correo electrónico: parece incompleto.',
-      missing: 'Falta completar: ',
+      review: 'Revise los campos marcados.',
       sending: 'Enviando mensaje…',
       sent: 'Mensaje enviado. Le responderemos por correo.',
       failed: 'No se pudo enviar el mensaje. Intente de nuevo o escriba a info@tiquiciatech.com.'
     },
     en: {
+      required: { nombre: 'Enter your name.', correo: 'Enter your email address.', mensaje: 'Enter your message.' },
       email: 'Check the email address: it looks incomplete.',
-      missing: 'Still needed: ',
+      review: 'Check the marked fields.',
       sending: 'Sending message…',
       sent: 'Message sent. We will reply by email.',
       failed: 'The message could not be sent. Try again or email info@tiquiciatech.com.'
     }
   };
   var t = TEXTS[document.documentElement.lang] || TEXTS.es;
+
+  // Con JavaScript, la validación la hace este archivo; sin él, la hace el navegador.
+  form.noValidate = true;
+  var fields = form.querySelectorAll('input[required], textarea[required]');
+
+  // Devuelve el problema de un campo, o '' si está bien.
+  function problem(field) {
+    if (!field.value.trim()) return t.required[field.id];
+    if (!field.checkValidity()) return t.email;
+    return '';
+  }
+
+  // Muestra u oculta el mensaje de error debajo del campo.
+  function mark(field, text) {
+    var id = field.id + '-err';
+    var note = document.getElementById(id);
+    if (!text) {
+      field.classList.remove('invalid');
+      field.removeAttribute('aria-invalid');
+      field.removeAttribute('aria-describedby');
+      if (note) note.remove();
+      return;
+    }
+    if (!note) {
+      note = document.createElement('p');
+      note.id = id;
+      note.className = 'err';
+      field.parentNode.appendChild(note);
+    }
+    note.textContent = text;
+    field.classList.add('invalid');
+    field.setAttribute('aria-invalid', 'true');
+    field.setAttribute('aria-describedby', id);
+  }
+
+  // Al corregir un campo marcado, el error se quita de inmediato.
+  fields.forEach(function (field) {
+    field.addEventListener('input', function () {
+      if (!field.classList.contains('invalid')) return;
+      mark(field, problem(field));
+      if (!form.querySelector('.invalid')) setStatus('');
+    });
+  });
 
   function setStatus(text, kind) {
     status.textContent = text;
@@ -58,21 +103,15 @@
   form.addEventListener('submit', function (event) {
     event.preventDefault();
 
-    // Validación: marca el primer campo con problema y dice qué falta.
-    var fields = form.querySelectorAll('input[required], textarea[required]');
+    // Validación: cada campo con problema lleva su propio mensaje.
     var firstBad = null;
     fields.forEach(function (field) {
-      var bad = !field.checkValidity();
-      field.classList.toggle('invalid', bad);
-      if (bad && !firstBad) firstBad = field;
+      var text = problem(field);
+      mark(field, text);
+      if (text && !firstBad) firstBad = field;
     });
     if (firstBad) {
-      setStatus(
-        firstBad.type === 'email' && firstBad.value
-          ? t.email
-          : t.missing + form.querySelector('label[for="' + firstBad.id + '"]').textContent.trim() + '.',
-        'error'
-      );
+      setStatus(t.review, 'error');
       firstBad.focus();
       return;
     }
@@ -82,7 +121,7 @@
 
     var data = {};
     new FormData(form).forEach(function (value, key) {
-      if (key !== '_next' && key !== '_honey') data[key] = value;
+      if (key !== '_next' && key !== '_honey') data[key] = typeof value === 'string' ? value.trim() : value;
     });
 
     button.disabled = true;
