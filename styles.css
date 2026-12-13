@@ -291,6 +291,19 @@ a { color: inherit; }
 .groups li::before { border-color: #ffd9a3; }
 .caps strong, .groups strong { color: var(--blanco); font-weight: 600; }
 
+/* Prueba: lo que produce el sistema */
+.proof {
+  margin-top: clamp(12px, 2vw, 24px);
+  display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 72px); align-items: start;
+}
+.proof p { max-width: 50ch; }
+.proof figure { margin: clamp(36px, 5vw, 56px) 0 0; }
+.proof img {
+  display: block; width: 100%; height: auto; max-height: 620px; object-fit: cover; object-position: top;
+  border-radius: 18px; box-shadow: 0 18px 40px -12px rgba(20, 6, 34, .55);
+}
+.proof figcaption { margin-top: 12px; font-size: .95rem; color: rgba(238, 243, 241, .8); }
+
 .groups {
   margin-top: clamp(12px, 2vw, 24px);
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(24px, 3.5vw, 48px);
@@ -361,7 +374,8 @@ form .btn { justify-self: start; }
 
 /* ---------- Pantallas pequeñas ---------- */
 @media (max-width: 760px) {
-  .services li, .contact-grid, .case-cols, .caps, .feats, .groups, .uses { grid-template-columns: 1fr; }
+  .services li, .contact-grid, .case-cols, .caps, .feats, .groups, .uses, .proof { grid-template-columns: 1fr; }
+  .proof figure { margin-top: 8px; }
   .groups { gap: 8px 0; }
   .flow { grid-template-columns: 1fr; justify-items: stretch; }
   .flow-link { height: 70px; place-items: center start; }
