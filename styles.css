@@ -353,6 +353,8 @@ a { color: inherit; }
 .case-note p { max-width: 60ch; }
 .case-note p + p { margin-top: 12px; }
 .case-short { max-width: 58ch; }
+.feats + .case-short { margin-top: clamp(24px, 3vw, 36px); }
+.case-short + .feats { margin-top: 26px; }
 .case .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .case a.btn-ghost { color: var(--papel); }
 .case-full { margin-top: 0; }
